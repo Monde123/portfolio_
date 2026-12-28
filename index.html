@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio de Moise Koudanko, développeur mobile Flutter & React Native."
+    />
+    <title>Moise Koudanko — Développeur mobile</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23cfff62' stroke='%23171916' stroke-width='4'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-size='22' font-weight='700' fill='%23171916'%3EMK%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Navigation principale">
+        <a class="brand" href="#top" aria-label="Accueil">
+          <span>MK</span>
+        </a>
+        <div class="nav-links">
+          <a href="#projects">Projets</a>
+          <a href="#stack">Compétences</a>
+          <a href="#about">À propos</a>
+        </div>
+        <a class="nav-cta" href="https://github.com/Monde123" target="_blank" rel="noreferrer">
+          GitHub
+          <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Cotonou, Bénin · Disponible pour collaborer</p>
+          <h1>Moise<br /><em>Koudanko</em></h1>
+          <p class="lead">
+            Développeur mobile spécialisé en <strong>Flutter</strong> et
+            <strong>React Native</strong>. J'aime transformer des idées complexes
+            en expériences simples, esthétiques et fiables.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Découvrir mes projets</a>
+            <a class="button button-secondary" href="https://github.com/Monde123" target="_blank" rel="noreferrer">
+              Voir mon GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Résumé professionnel">
+          <div class="portrait">
+            <div class="portrait-grid"></div>
+            <div class="initials">MK</div>
+          </div>
+          <div class="profile-meta">
+            <div>
+              <span class="meta-label">Rôle</span>
+              <strong>Mobile Developer</strong>
+            </div>
+            <div>
+              <span class="meta-label">Domaines</span>
+              <strong>Mobile · Web · IA</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="Chiffres clés">
+        <article>
+          <strong>27+</strong>
+          <span>Dépôts publics</span>
+        </article>
+        <article>
+          <strong>Flutter</strong>
+          <span>Applications multiplateformes</span>
+        </article>
+        <article>
+          <strong>Python</strong>
+          <span>Automatisation & vision par ordinateur</span>
+        </article>
+        <article>
+          <strong>IA</strong>
+          <span>Agents & outils créatifs</span>
+        </article>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Sélection</p>
+            <h2>Projets réalisés</h2>
+          </div>
+          <p>
+            Une sélection de travaux personnels mettant en avant le produit,
+            l'ingénierie et l'expérimentation technique.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-featured">
+            <div class="project-art art-mookoop">
+              <div class="browser-frame">
+                <div class="browser-bar"><i></i><i></i><i></i></div>
+                <div class="store-card">
+                  <div class="store-card-top"></div>
+                  <div class="store-card-lines"><i></i><i></i></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>TypeScript</span><span>Local-first</span></div>
+              <h3>Mookoop Studio</h3>
+              <p>
+                Studio graphique dans le navigateur pour créer des captures
+                App Store, Google Play et bannières Feature Graphic. Le traitement
+                reste local : aucun compte, aucun filigrane et aucun téléversement.
+              </p>
+              <div class="project-links">
+                <a href="https://mookoop.studio" target="_blank" rel="noreferrer">Voir le site <span>↗</span></a>
+                <a href="https://github.com/Monde123/mookoop" target="_blank" rel="noreferrer">Code source <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-art art-career">
+              <div class="terminal">
+                <span>$ career audit</span>
+                <b>✓ CV analysé</b>
+                <b>✓ Compétences détectées</b>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>Python</span><span>CLI</span><span>LLM</span></div>
+              <h3>CareerAgent</h3>
+              <p>
+                Assistant en ligne de commande pour analyser plusieurs formats de CV,
+                découvrir des compétences et produire des audits de carrière grâce
+                à un backend compatible OpenAI.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Monde123/CareerAgent-" target="_blank" rel="noreferrer">Code source <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-art art-motion">
+              <div class="pose-grid">
+                <div class="avatar-head"></div>
+                <div class="avatar-body"></div>
+                <div class="avatar-arm left"></div>
+                <div class="avatar-arm right"></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>Python</span><span>MediaPipe</span><span>3D</span></div>
+              <h3>Mimo — Video to Mixamo</h3>
+              <p>
+                Pipeline CPU uniquement transformant une vidéo en animation 3D pour
+                personnages riggés Mixamo, avec export FBX/BVH pour l'animation
+                et la langue des signes.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Monde123/Mimo-Video2mixamo" target="_blank" rel="noreferrer">Code source <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-art art-mobile">
+              <div class="phone">
+                <div class="phone-notch"></div>
+                <div class="phone-screen">
+                  <i></i><i></i><i></i>
+                  <b></b>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
+              <h3>E-learning Mobile</h3>
+              <p>
+                Application d'apprentissage avec contenus vidéo, interactions
+                simulées et intégrations Firebase. Projet orienté expérimentation
+                mobile complète.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Monde123/E_learning" target="_blank" rel="noreferrer">Code source <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-art art-schema">
+              <div class="code-block">
+                <span>schema</span> → <b>UI native</b><br />
+                <span>Android · iOS · Web</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>React Native</span><span>CLI</span><span>TypeScript</span></div>
+              <h3>rn-schema-ui</h3>
+              <p>
+                Générateur de code React Native piloté par schéma. Il transforme
+                des définitions typées en écrans, composants et configurations
+                cohérents sur plusieurs plateformes.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Monde123/rn-schema-ui" target="_blank" rel="noreferrer">Code source <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-art art-readme">
+              <div class="markdown">
+                <b># README</b>
+                <span>▶ identity</span>
+                <span>▶ principles</span>
+                <span>▶ projects</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags"><span>JavaScript</span><span>Design system</span><span>Open source</span></div>
+              <h3>ReadMy</h3>
+              <p>
+                Bibliothèque open source de modèles anonymisés pour README GitHub,
+                avec composants réutilisables, motifs de design et ressources SVG
+                documentées.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/Monde123/ReadMy" target="_blank" rel="noreferrer">Code source <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section stack-section" id="stack">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Boîte à outils</p>
+            <h2>Compétences</h2>
+          </div>
+        </div>
+        <div class="stack-grid">
+          <article>
+            <span>01</span>
+            <h3>Mobile</h3>
+            <p>Flutter, Dart, React Native, TypeScript, architecture d'applications multiplateformes.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Web & produit</h3>
+            <p>TypeScript, JavaScript, HTML/CSS, interfaces responsives et outils orientés utilisateur.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>IA & informatique</h3>
+            <p>Python, MediaPipe, automatisation, agents, traitement vidéo et génération d'animations.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Backend & données</h3>
+            <p>Firebase, modélisation, intégrations API et conception de services pour applications mobiles.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <p class="kicker">À propos</p>
+        <div class="about-layout">
+          <h2>Construire avec soin, du détail technique à l'expérience finale.</h2>
+          <div>
+            <p>
+              Étudiant en informatique et mathématiques appliquées, je développe
+              des applications mobiles et des outils numériques où le code, le
+              design et l'usage doivent avancer ensemble.
+            </p>
+            <p>
+              Mon travail couvre le prototypage, l'interface, les intégrations
+              techniques et les systèmes orientés IA — toujours avec une
+              attention particulière à la lisibilité et à la robustesse.
+            </p>
+            <a class="text-link" href="https://github.com/Monde123" target="_blank" rel="noreferrer">
+              Collaborer sur GitHub <span>↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <a class="brand footer-brand" href="#top"><span>MK</span></a>
+        <p>© <span id="year"></span> Moise Koudanko</p>
+      </div>
+      <a href="https://github.com/Monde123" target="_blank" rel="noreferrer">github.com/Monde123 ↗</a>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
