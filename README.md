@@ -1,38 +1,20 @@
-# Portfolio
+# Portfolio — Moise Koudanko
 
-Mon portfolio personnel pour présenter mes projets, compétences et expériences.
+Portfolio personnel statique présentant les projets publics de Moise Koudanko :
+développement mobile, applications web, automatisation, IA et outils créatifs.
 
-> Ce dépôt est actuellement en cours de construction.
+## Aperçu
 
-## À propos
+- Interface française claire et responsive
+- Présentation vérifiée à partir des dépôts GitHub publics
+- Liens vers les démonstrations et dépôts
+- Aucun framework ni dépendance runtime
 
-Ce site constitue mon espace professionnel principal. Il permettra de regrouper :
+## Exécuter localement
 
-- une présentation personnelle ;
-- mes projets réalisés ;
-- mes compétences techniques ;
-- mes coordonnées et liens professionnels.
-
-## Projet
-
-Le projet ne contient pas encore de code applicatif. Ce README servira de base jusqu'à l'ajout du framework, des fichiers sources et des instructions spécifiques de lancement.
-
-## Structure
-
-```text
-portfolio_/
-└── README.md
+```bash
+cd portfolio
+python3 -m http.server 4173
 ```
 
-## Contribution
-
-Les suggestions sont les bienvenues. Pour proposer une modification :
-
-1. forkez le dépôt ;
-2. créez une branche dédiée ;
-3. ajoutez vos changements ;
-4. ouvrez une Pull Request.
-
-## Licence
-
-Aucune licence n'est définie pour le moment.
+Ouvrir ensuite `http://localhost:4173`.
